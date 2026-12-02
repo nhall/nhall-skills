@@ -19,7 +19,7 @@ Install only the ones you want. Auto-update is off by default for marketplaces o
 |---|---|
 | [`shared-audit`](plugins/shared-audit/skills/shared-audit/SKILL.md) | Before you commit, checks the diff for new helpers that duplicate utilities the project already has in its shared or common code, and reports matches by confidence. Reports only; it never edits. |
 | [`repo-check`](plugins/repo-check/skills/repo-check/SKILL.md) | Checks every non-archived repo you own on GitHub for open Dependabot, code-scanning and secret-scanning alerts, open Dependabot PRs, and repos with dependencies but alerts off. It ranks what needs action and suggests a next step for each; changes happen only when you ask. The bundled `repo_check.py` also runs on its own from a terminal (needs `gh`). |
-| [`timemap`](https://github.com/nhall/timemap) | Turns a day of Claude Code sessions into a Time Map: hours per ticket, overlap between parallel sessions, and gaps with no activity. Lives in its own repo. |
+| [`timemap`](https://github.com/nhall/timemap) | Turns a day of Claude Code sessions into a Time Map: hours per ticket and gaps with no activity. Lives in its own repo. |
 
 Bigger skills get their own repo and are listed here by reference, so this marketplace is the one place to find everything.
 
